@@ -103,19 +103,3 @@ Still needed to reproduce the reported experiments:
 
 The application source passed a Python syntax check, and the local model archive passed an integrity check. Its Git blob hash matches the uploaded model. These checks do not replace an application run or an accuracy evaluation.
 
-## Project team and acknowledgments
-
-Hiba Moussadek and Marwane Drissi worked together as a binôme on the CNN project.
-
-The report cover credits **Marwane Drissi, Jamila Ouzane, Hibat Allah Moussadek, and Hiba Bensaid**. All report contributors are acknowledged; the report does not assign individual responsibilities.
-
-**Supervisor:** Prof. Nabil Azouagh  
-**Institution:** Faculty of Sciences and Techniques of Mohammedia, Hassan II University  
-**Academic year:** 2024–2025
-
-## Next steps
-
-- Recover and publish the original training workflow and verified dataset metadata.
-- Reconcile the report architecture with the saved checkpoint.
-- Evaluate with held-out writers and inspect errors between similar letters.
-- Lock a tested environment and add a small reproducible inference example.
